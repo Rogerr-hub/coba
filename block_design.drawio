@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="4oFqzLNW_NaiMn1YDUpQ">
-    <mxGraphModel dx="1414" dy="764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="808" dy="437" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -20,7 +20,7 @@
           <mxGeometry height="60" width="120" x="170" y="460" as="geometry" />
         </mxCell>
         <mxCell id="ZVBq96eTD_2KZSdhRtGY-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="Parallel DMA" vertex="1">
-          <mxGeometry height="60" width="120" x="350" y="330" as="geometry" />
+          <mxGeometry height="60" width="120" x="340" y="330" as="geometry" />
         </mxCell>
         <mxCell id="ZVBq96eTD_2KZSdhRtGY-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=16;" value="Softmax" vertex="1">
           <mxGeometry height="60" width="120" x="340" y="460" as="geometry" />
@@ -43,13 +43,13 @@
             <mxPoint x="549.5" y="167" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ZVBq96eTD_2KZSdhRtGY-15" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.138;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=3;fillColor=#fad9d5;strokeColor=#ae4132;fontStyle=1;fontSize=16;" value="">
+        <mxCell id="ZVBq96eTD_2KZSdhRtGY-15" edge="1" parent="1" source="ZVBq96eTD_2KZSdhRtGY-6" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=3;fillColor=#fad9d5;strokeColor=#ae4132;fontStyle=1;fontSize=16;" value="">
           <mxGeometry height="100" relative="1" width="100" as="geometry">
             <mxPoint x="230.5" y="322" as="sourcePoint" />
             <mxPoint x="229.5" y="259" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ZVBq96eTD_2KZSdhRtGY-16" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.138;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=3;fillColor=#fad9d5;strokeColor=#ae4132;fontStyle=1;fontSize=16;" value="">
+        <mxCell id="ZVBq96eTD_2KZSdhRtGY-16" edge="1" parent="1" source="ZVBq96eTD_2KZSdhRtGY-9" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=3;fillColor=#fad9d5;strokeColor=#ae4132;fontStyle=1;fontSize=16;" value="">
           <mxGeometry height="100" relative="1" width="100" as="geometry">
             <mxPoint x="400.5" y="323" as="sourcePoint" />
             <mxPoint x="399.5" y="260" as="targetPoint" />
