@@ -13,19 +13,19 @@
         <mxCell id="ZVBq96eTD_2KZSdhRtGY-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=16;" value="BUS" vertex="1">
           <mxGeometry height="30" width="440" x="170" y="230" as="geometry" />
         </mxCell>
-        <mxCell id="ZVBq96eTD_2KZSdhRtGY-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="Parallel DMA" vertex="1">
+        <mxCell id="ZVBq96eTD_2KZSdhRtGY-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="DMA" vertex="1">
           <mxGeometry height="60" width="120" x="170" y="330" as="geometry" />
         </mxCell>
         <mxCell id="ZVBq96eTD_2KZSdhRtGY-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=16;" value="Systolic Array" vertex="1">
           <mxGeometry height="60" width="120" x="170" y="460" as="geometry" />
         </mxCell>
-        <mxCell id="ZVBq96eTD_2KZSdhRtGY-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="Parallel DMA" vertex="1">
+        <mxCell id="ZVBq96eTD_2KZSdhRtGY-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="DMA" vertex="1">
           <mxGeometry height="60" width="120" x="340" y="330" as="geometry" />
         </mxCell>
         <mxCell id="ZVBq96eTD_2KZSdhRtGY-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=16;" value="Softmax" vertex="1">
           <mxGeometry height="60" width="120" x="340" y="460" as="geometry" />
         </mxCell>
-        <mxCell id="ZVBq96eTD_2KZSdhRtGY-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="Parallel DMA" vertex="1">
+        <mxCell id="ZVBq96eTD_2KZSdhRtGY-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" value="DMA" vertex="1">
           <mxGeometry height="60" width="120" x="490" y="330" as="geometry" />
         </mxCell>
         <mxCell id="ZVBq96eTD_2KZSdhRtGY-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=16;" value="FFN" vertex="1">
