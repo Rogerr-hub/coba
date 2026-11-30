@@ -177,6 +177,9 @@
             <mxPoint x="700" y="140" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="tGswLyTzvfi0MTRncCDm-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;PL&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="440" y="271" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
